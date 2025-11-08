@@ -1,0 +1,5 @@
+{
+  "name": "AffidavitPro",
+  "description": "A web application to create, preview, and download legal affidavits online through a simple, multi-step process. This platform streamlines the creation of documents like name changes, address proofs, and rental declarations.",
+  "requestFramePermissions": []
+}
